@@ -1,0 +1,6 @@
+{
+  "name": "Fotograma",
+  "description": "Analiza videos localmente y extrae los fotogramas con mayor nitidez y claridad en formato PNG sin pérdida a resolución nativa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
